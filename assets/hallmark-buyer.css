@@ -1,0 +1,320 @@
+/* Hallmark · v2.0.0 · redesign: full · theme: Orchestrata brand · Stage (home), comparison (pilot), workspace (Promise Check) · signature: real dispatch replay */
+/* Hallmark · critique: put the decision before the screenshot; let rules and results carry the first screen. */
+/* Hallmark · reworded "Check a sample disruption" to "Run the sample" · distinguish the browser solver from a recorded replay. */
+
+html, body {
+  overflow-x: clip;
+}
+
+.buyer-redesign {
+  --buyer-ground: var(--dataset-surface);
+  --buyer-line: var(--dataset-edge);
+  --buyer-radius: .375rem;
+  --buyer-pad: clamp(1.125rem, 2.7vw, 2.125rem);
+  --buyer-gap: clamp(1.5rem, 5vw, 5rem);
+}
+
+.buyer-redesign main :is(h1,h2) {
+  min-width: 0;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+.buyer-redesign .buyer-note {
+  margin: .7rem 0 0;
+  color: var(--muted);
+  font-size: .9375rem;
+}
+
+.buyer-redesign .header-navigation .buyer-nav-contact {
+  border-color: transparent;
+}
+
+.buyer-redesign .header-navigation .buyer-nav-contact:hover {
+  border-color: var(--buyer-line);
+}
+
+.buyer-redesign .home-focus-hero {
+  grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);
+  gap: var(--buyer-gap);
+  padding-block: clamp(2.75rem, 6vw, 6rem);
+}
+
+.buyer-redesign .home-focus-copy {
+  min-width: 0;
+}
+
+.buyer-redesign .home-focus-copy h1 {
+  max-inline-size: 13ch;
+  font-size: clamp(2.65rem, 5.6vw, 5.3rem);
+  line-height: .99;
+  text-wrap: pretty;
+}
+
+.buyer-redesign .home-focus-lead {
+  max-inline-size: 34ch;
+  margin: 1.1rem 0 1.45rem;
+}
+
+.buyer-redesign .promise-start {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem 1.45rem;
+}
+
+.buyer-redesign .promise-start > a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  margin: 0;
+  font-weight: 650;
+}
+
+.buyer-redesign .home-focus-demo {
+  position: relative;
+  max-width: none;
+  padding: var(--buyer-pad);
+  border: 1px solid var(--buyer-line);
+  border-block-start: 3px solid var(--accent);
+  border-radius: var(--buyer-radius);
+  background: var(--buyer-ground);
+}
+
+.buyer-redesign .home-focus-demo legend,
+.buyer-redesign .home-focus-proof-link {
+  font-size: .9375rem;
+}
+
+.buyer-redesign .home-focus-controls label {
+  padding-inline: .6rem;
+  min-block-size: 44px;
+}
+
+.buyer-redesign .home-focus-plan h3 {
+  font-size: clamp(1.15rem, 2.4vw, 1.6rem);
+}
+
+.buyer-redesign .home-focus-plan dl > div {
+  padding-block: .55rem;
+}
+
+.buyer-redesign .home-focus-plan dd,
+.buyer-redesign .pilot-report dd {
+  font-variant-numeric: tabular-nums;
+}
+
+.buyer-redesign .home-focus-outcome {
+  min-block-size: 0;
+}
+
+.buyer-redesign .home-focus-section {
+  padding-block: clamp(1.75rem, 4vw, 3.75rem);
+}
+
+.buyer-redesign .home-focus-cases > li {
+  border-block-start: 1px solid var(--buyer-line);
+  padding-block: .65rem;
+}
+
+.buyer-redesign .buyer-workbench,
+.buyer-redesign .buyer-more-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: var(--buyer-gap);
+  align-items: start;
+}
+
+.buyer-workbench > div > p {
+  max-inline-size: 33ch;
+  margin-block: 0;
+  color: var(--muted);
+}
+
+.buyer-redesign .buyer-workbench figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.buyer-redesign .buyer-workbench figure img {
+  border: 1px solid var(--buyer-line);
+  border-radius: var(--buyer-radius);
+}
+
+.buyer-redesign .buyer-more-tools .assignment-capture {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.buyer-redesign .buyer-more-tools nav {
+  display: grid;
+  align-content: start;
+}
+
+.buyer-redesign .buyer-more-tools nav a {
+  display: flex;
+  align-items: center;
+  min-block-size: 44px;
+  border-block-end: 1px solid var(--buyer-line);
+}
+
+.buyer-redesign .pilot-intro {
+  padding-block: clamp(2rem, 4vw, 3.5rem) clamp(.65rem, 2vw, 1.5rem);
+  animation: none;
+}
+
+.buyer-redesign .pilot-intro h1,
+.buyer-redesign .promise-hero h1 {
+  max-inline-size: 19ch;
+  text-wrap: pretty;
+  font-size: clamp(2.35rem, 5vw, 4.6rem);
+  line-height: 1.02;
+}
+
+.buyer-redesign .pilot-intro .intro,
+.buyer-redesign .promise-hero > p {
+  max-inline-size: 61ch;
+}
+
+.buyer-redesign .pilot-engagement {
+  gap: var(--buyer-gap);
+}
+
+.buyer-redesign .pilot-engagement .contact,
+.buyer-redesign .pilot-deliverable {
+  border-block-start: 3px solid var(--accent);
+  padding: var(--buyer-pad);
+  border-radius: var(--buyer-radius);
+  background: var(--buyer-ground);
+}
+
+.buyer-redesign .pilot-engagement #contact {
+  scroll-margin-block-start: 6rem;
+}
+
+.buyer-redesign .pilot-engagement .contact-links {
+  margin-block-start: .5rem;
+}
+
+.buyer-redesign .pilot-report {
+  border-block-start: 1px solid var(--buyer-line);
+  margin-block-start: .75rem;
+}
+
+.buyer-redesign .pilot-preparation {
+  max-inline-size: 72ch;
+  margin-block-start: 2rem;
+}
+
+.buyer-redesign .pilot-preparation > .steps {
+  display: grid;
+  padding-inline-start: 1.25rem;
+  gap: .7rem;
+}
+
+.buyer-redesign .promise-hero {
+  padding-block: clamp(1.75rem, 4vw, 3rem) .75rem;
+}
+
+.buyer-redesign .promise-grid {
+  gap: clamp(1rem, 3vw, 2rem);
+  margin-block-start: .75rem;
+}
+
+.buyer-redesign .promise-panel {
+  border-color: var(--buyer-line);
+  border-radius: var(--buyer-radius);
+  padding: var(--buyer-pad);
+}
+
+.buyer-redesign .promise-grid > .promise-panel:first-child {
+  background: var(--buyer-ground);
+}
+
+.buyer-redesign .promise-grid > .promise-panel:nth-child(2) {
+  border-block-start: 3px solid var(--accent);
+}
+
+.buyer-redesign .promise-panel select {
+  min-block-size: 44px;
+  font: inherit;
+  background: var(--paper);
+  border: 1px solid var(--buyer-line);
+  color: var(--ink);
+}
+
+.buyer-redesign .promise-button {
+  min-block-size: 44px;
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: var(--accent);
+  border-radius: var(--buyer-radius);
+}
+
+.buyer-redesign .promise-lock {
+  border-inline-start-color: var(--accent);
+}
+
+.buyer-redesign .promise-table :is(td,th) {
+  border-block-end-color: var(--buyer-line);
+}
+
+@media (max-width: 54rem) {
+  .buyer-redesign .home-focus-hero,
+  .buyer-redesign .buyer-workbench,
+  .buyer-redesign .buyer-more-tools {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .buyer-redesign main :is(a,button,summary) {
+    transition: none;
+  }
+}
+
+.buyer-redesign :is(a, button, input, select, summary):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.buyer-redesign :is(button, .hero-primary, .home-focus-action):active {
+  text-decoration: underline;
+}
+
+.buyer-redesign .promise-panel select {
+  border: 1px solid var(--muted);
+}
+
+.buyer-redesign button:disabled {
+  background: var(--buyer-ground);
+  color: var(--muted);
+  border-color: var(--buyer-line);
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+[hidden] { display: none !important; }
+
+.buyer-redesign .promise-limits h2:not(:first-child) {
+  margin-block-start: 2rem;
+}
+
+@media (max-width: 40rem) {
+  .buyer-redesign .promise-table table {
+    table-layout: fixed;
+    font-size: .825rem;
+  }
+
+  .buyer-redesign .promise-table :is(td,th) {
+    padding: .5rem .25rem;
+    overflow-wrap: anywhere;
+  }
+
+  .buyer-redesign .promise-table th:nth-child(1) { width: 23%; }
+  .buyer-redesign .promise-table th:nth-child(2) { width: 18%; }
+  .buyer-redesign .promise-table th:nth-child(3) { width: 23%; }
+  .buyer-redesign .promise-table th:nth-child(4) { width: 36%; }
+}
